@@ -174,12 +174,6 @@ Monthly Revenue at Risk = Sum of monthly charges of churned customers
 * Active customers: Analysis Date minus Subscription Start Date
 
 
-### Sample Query: Churn Rate by Subscription Plan
-
-```sql
--- Paste your query here
-```
-
 ## How to Run
 
 1. Clone the repository.
@@ -187,7 +181,3 @@ Monthly Revenue at Risk = Sum of monthly charges of churned customers
 3. Load the source Excel data into Microsoft SQL Server and update the connection string in the notebook.
 4. Open the Jupyter Notebook and run the cells in order.
 
-## Author
-
-[Your Name]
-[LinkedIn or GitHub profile link]

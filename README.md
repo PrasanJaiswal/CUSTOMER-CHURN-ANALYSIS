@@ -173,16 +173,6 @@ Monthly Revenue at Risk = Sum of monthly charges of churned customers
 * Churned customers: Cancellation Date minus Subscription Start Date
 * Active customers: Analysis Date minus Subscription Start Date
 
-## SQL Analysis
-
-SQL queries were written to answer these questions:
-
-1. What is the total customer base?
-2. How are customers spread across subscription plans?
-3. What are the average monthly charges for each plan?
-4. Which plan has the highest churn rate?
-5. Which five states have the highest churn rates, among states with at least five customers?
-6. How can customer and subscription information be combined for analysis?
 
 ### Sample Query: Churn Rate by Subscription Plan
 
